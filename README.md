@@ -6,8 +6,8 @@ Trinity brings together helpdesk ticketing, IT asset and service management, and
 interface, on a single hardened Debian image that you run on your own hardware or cloud.
 
 > [!IMPORTANT]
-> **Status: early, pre-release.** This repository describes the project. The source code is being cleaned up and
-> will be published here in stages. Nothing here is ready to install yet.
+> **Status: early, pre-release.** This repository describes the project. The source code will be published here
+> once the complete product works end to end. Nothing here is ready to install yet.
 
 ---
 
@@ -66,12 +66,16 @@ workspace for tickets, assets and calls rather than three tools stitched togethe
 
 ## Roadmap
 
-The work is published in stages:
+The code will be released as a whole, once every part of the product works end to end:
 
-1. **Project description:** this repository, as it stands today.
-2. **Core:** the authority and audit service, the web interface, and the Zammad integration.
-3. **Appliance:** the reproducible image build and first-boot provisioning.
-4. **More pillars:** GLPI asset integration, telephony, and optional AI assistance.
+- **Core:** the authority and audit service, and the web interface.
+- **Helpdesk:** the Zammad integration.
+- **Assets and ITSM:** the GLPI integration.
+- **Telephony:** call normalization and linking from your phone system.
+- **AI assistance:** optional and model-neutral, through the same permissions and audit as everything else.
+- **Appliance:** the reproducible image build and first-boot provisioning.
+
+Until then, this repository describes the project.
 
 ## License
 
