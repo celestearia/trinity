@@ -1,6 +1,11 @@
-# Trinity
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/trinity-lockup-dark.svg">
+    <img src="assets/brand/trinity-lockup-light.svg" alt="Trinity" width="240">
+  </picture>
+</h1>
 
-**A self-hosted IT service desk, delivered as one bootable appliance.**
+<p align="center"><strong>A self-hosted IT service desk, delivered as one bootable appliance.</strong></p>
 
 Trinity brings together helpdesk ticketing, IT asset and service management, and telephony behind a single
 interface, on a single hardened Debian image that you run on your own hardware or cloud.
@@ -64,6 +69,12 @@ graph TD
 IT and support teams who need to keep control of their data and infrastructure, and who want one coherent
 workspace for tickets, assets and calls rather than three tools stitched together by hand.
 
+## See it in practice
+
+- **[A day with Trinity](docs/a-day-with-trinity.md):** follow a support team through a week of real-looking
+  problems, from a two-centime accounting mismatch to a server that cannot be reached.
+- **[Design principles](docs/design-principles.md):** how Trinity looks, speaks, and explains what it hides.
+
 ## Roadmap
 
 The code will be released as a whole, once every part of the product works end to end:
@@ -76,6 +87,12 @@ The code will be released as a whole, once every part of the product works end t
 - **Appliance:** the reproducible image build and first-boot provisioning.
 
 Until then, this repository describes the project.
+
+## Get involved
+
+Code contributions open with the code. Until then, the most useful thing you can share is how you would use
+Trinity: start a thread in [Discussions](https://github.com/celestearia/trinity/discussions), or read
+[CONTRIBUTING.md](CONTRIBUTING.md). To report a security problem, see [SECURITY.md](SECURITY.md).
 
 ## License
 
